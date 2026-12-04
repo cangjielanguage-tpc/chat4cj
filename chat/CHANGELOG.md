@@ -1,3 +1,7 @@
+## 1.0.3
+
+完全开启relro
+
 ## 1.0.2
 
 - 适配 DevEco Studio 6.1.1 Release(6.1.1.280)
